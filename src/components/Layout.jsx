@@ -78,6 +78,11 @@ export function Header({ theme, setTheme, toggle, scrolled }) {
     return () => { window.removeEventListener('keydown', onKey); window.removeEventListener('resize', onResize) }
   }, [])
 
+  useEffect(() => {
+    document.body.classList.toggle('menu-open', open)
+    return () => document.body.classList.remove('menu-open')
+  }, [open])
+
   return (
     <>
       <header className={`site-header${scrolled ? ' is-scrolled' : ''}`} id="siteHeader">

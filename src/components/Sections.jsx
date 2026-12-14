@@ -26,7 +26,8 @@ export function Hero() {
         <div className="hero__content">
           <h1 className="hero__title" data-reveal style={{ '--d': '.05s' }}>
             <span className="hero__hi">Hi, I am</span>
-            <span className="hero__name">CodeNest</span>
+            <span className="hero__name">Haseeb Saleem</span>
+            <span className="hero__founder">the founder of CodeNest</span>
             <span className="hero__role">Web Developer{' '}
               <span className={`grad-text rotator${out ? ' is-out' : ''}`} id="rotator">{words[index]}</span>
             </span>
@@ -48,9 +49,9 @@ export function Hero() {
           </div>
 
           <div className="hero__stats" data-reveal style={{ '--d': '.28s' }}>
-            <div><strong>3+</strong><span>Years Experience</span></div>
-            <div><strong>20+</strong><span>Projects Done</span></div>
-            <div><strong>34+</strong><span>Happy Clients</span></div>
+            <div><strong>3<span className="stat-plus">+</span></strong><span>Years Experience</span></div>
+            <div><strong>20<span className="stat-plus">+</span></strong><span>Projects Done</span></div>
+            <div><strong>34<span className="stat-plus">+</span></strong><span>Happy Clients</span></div>
           </div>
         </div>
 
@@ -58,7 +59,7 @@ export function Hero() {
           <div className="portrait">
             <div className="portrait__glow" aria-hidden="true" />
             <div className="portrait__frame">
-              <img src="/assets/profile.jpg" alt="Portrait of CodeNest" width="512" height="512" />
+              <img src="/assets/profile.jpg" alt="Portrait of Haseeb Saleem" width="512" height="512" />
             </div>
           </div>
         </div>
@@ -155,10 +156,10 @@ export function About({ onOpen }) {
               <li><span aria-hidden="true">✦</span> AWS Cloud &amp; DevOps pipelines</li>
             </ul>
             <div className="stats" data-reveal style={{ '--d': '.22s' }}>
-              <div className="stat"><strong><span data-count="20">0</span>+</strong><span>Projects</span></div>
-              <div className="stat"><strong><span data-count="34">0</span>+</strong><span>Positive reviews</span></div>
+              <div className="stat"><strong><span data-count="20">0</span><span className="stat-plus">+</span></strong><span>Projects</span></div>
+              <div className="stat"><strong><span data-count="34">0</span><span className="stat-plus">+</span></strong><span>Positive reviews</span></div>
               <div className="stat"><strong><span data-count="5">0</span>.0</strong><span>Rating</span></div>
-              <div className="stat"><strong><span data-count="3">0</span>+</strong><span>Years exp.</span></div>
+              <div className="stat"><strong><span data-count="3">0</span><span className="stat-plus">+</span></strong><span>Years exp.</span></div>
             </div>
           </div>
         </div>
