@@ -59,7 +59,7 @@ export function Hero() {
           <div className="portrait">
             <div className="portrait__glow" aria-hidden="true" />
             <div className="portrait__frame">
-              <img src="/assets/profile.jpg" alt="Haseeb Saleem, founder of CodeNest, smiling in a navy blazer" width="512" height="512" fetchpriority="high" decoding="async" />
+              <img src="/assets/profile.jpg" alt="Haseeb Saleem, founder of CodeNest, in a formal black suit and tie" width="512" height="512" fetchpriority="high" decoding="async" />
             </div>
           </div>
         </div>
