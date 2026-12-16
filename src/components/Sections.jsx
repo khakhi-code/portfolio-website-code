@@ -59,7 +59,7 @@ export function Hero() {
           <div className="portrait">
             <div className="portrait__glow" aria-hidden="true" />
             <div className="portrait__frame">
-              <img src="/assets/profile.jpg" alt="Portrait of Haseeb Saleem" width="512" height="512" />
+              <img src="/assets/profile.jpg" alt="Haseeb Saleem, founder of CodeNest, smiling in a navy blazer" width="512" height="512" fetchpriority="high" decoding="async" />
             </div>
           </div>
         </div>
@@ -82,12 +82,12 @@ export function Marquee() {
 /* ---------------- About ---------------- */
 export function About({ onOpen }) {
   const pics = [
-    { id: 'mehraya', src: '/assets/projects/mehraya.jpg', alt: 'Mehraya fashion storefront' },
-    { id: 'nick-wayde', src: '/assets/projects/nick-wayde.jpg', alt: 'Nick Wayde Designs renovation site' },
-    { id: 'studify', src: '/assets/projects/studify.jpg', alt: 'The Studify education platform' },
-    { id: 'autolab', src: '/assets/projects/autolab.jpg', alt: 'Autolab service website' },
-    { id: 'hilma', src: '/assets/projects/hilma.jpg', alt: 'Hilma Biocare brand site' },
-    { id: 'timeortaste', src: '/assets/projects/timeortaste.jpg', alt: 'TimeorTaste food platform' },
+    { id: 'mehraya', src: '/assets/projects/mehraya.jpg', alt: 'Mehraya fashion e-commerce storefront homepage' },
+    { id: 'nick-wayde', src: '/assets/projects/nick-wayde.jpg', alt: 'Nick Wayde Designs renovation studio website homepage' },
+    { id: 'studify', src: '/assets/projects/studify.jpg', alt: 'The Studify learning platform website homepage' },
+    { id: 'autolab', src: '/assets/projects/autolab.jpg', alt: 'Autolab Sales and Service automotive website homepage' },
+    { id: 'hilma', src: '/assets/projects/hilma.jpg', alt: 'Hilma Biocare supplement brand website homepage' },
+    { id: 'timeortaste', src: '/assets/projects/timeortaste.jpg', alt: 'TimeorTaste recipe blog homepage' },
   ]
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
@@ -132,7 +132,7 @@ export function About({ onOpen }) {
                 const project = PROJECTS.find((p) => p.id === pics[index].id)
                 if (project && onOpen) onOpen(project)
               }}>
-              <img key={pics[index].src} src={pics[index].src} alt={pics[index].alt} loading="lazy" />
+              <img key={pics[index].src} src={pics[index].src} alt={pics[index].alt} loading="lazy" decoding="async" />
               <span className="about__image-hint">Hover above / below to explore</span>
               <span className="about__image-open">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
               <div className="about__image-dots">
@@ -147,7 +147,7 @@ export function About({ onOpen }) {
           <div className="about__content">
             <span className="section-label" data-reveal><i />About me</span>
             <h2 className="section-title" data-reveal style={{ '--d': '.05s' }}>An engineer's rigour,<br />a designer's eye.</h2>
-            <p data-reveal style={{ '--d': '.1s' }}>I'm CodeNest — a developer who believes great digital products are equal parts <em>craft</em> and <em>engineering</em>. I build with modern stacks like Django, Next.js and Vue, then deploy on production-grade AWS infrastructure.</p>
+            <p data-reveal style={{ '--d': '.1s' }}>I'm Haseeb Saleem, founder of CodeNest — a freelance full-stack web developer who believes great digital products are equal parts <em>craft</em> and <em>engineering</em>. I build Django, Next.js and Vue applications and e-commerce stores, then deploy them on production-grade AWS infrastructure.</p>
             <p data-reveal style={{ '--d': '.14s' }}>From the first wireframe to the final deployment, I care about the details that make a product feel effortless — thoughtful interfaces, clean APIs, fast load times and infrastructure that stays healthy under real traffic.</p>
             <ul className="about__list" data-reveal style={{ '--d': '.18s' }}>
               <li><span aria-hidden="true">✦</span> Full-stack Django &amp; Python builds</li>
@@ -279,7 +279,7 @@ export function LiveSites() {
             <article className="live-card" key={site.url} style={{ '--hue': site.hue }} data-reveal>
               {site.image ? (
                 <div className="live-card__media">
-                  <img src={site.image} alt={`${site.name} homepage`} loading="lazy" />
+                  <img src={site.image} alt={`${site.name} live website homepage screenshot`} loading="lazy" decoding="async" />
                   <span className="live-card__status live-card__status--over"><i aria-hidden="true" /> Live</span>
                 </div>
               ) : (

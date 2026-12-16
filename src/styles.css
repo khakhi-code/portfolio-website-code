@@ -2671,3 +2671,33 @@ html { scroll-padding-top: 124px; }
   .contact__socials a { width: 42px; height: 42px; }
   .brand-icon--kwork { width: 20px !important; height: 24px !important; }
 }
+
+/* ============ Final responsive pass (phone + tablet) ============ */
+@media (max-width: 900px) {
+  .mobile-menu { padding: 90px 20px 28px !important; overflow-y: auto; }
+  .mobile-menu__nav a { font-size: 1.08rem !important; padding: 8px 0 !important; gap: 11px !important; }
+  .mobile-menu__nav a span { font-size: 0.6rem !important; }
+  .menu-appearance { margin-top: 14px !important; padding-top: 14px !important; }
+  .mobile-menu__foot { padding-top: 16px !important; }
+}
+@media (max-width: 680px) {
+  .mobile-menu { padding: 78px 16px 20px !important; }
+  .mobile-menu__nav a { font-size: 0.98rem !important; padding: 7px 0 !important; gap: 10px !important; }
+  .hero__title { font-size: clamp(2rem, 8.4vw, 2.8rem) !important; }
+  .hero__title .hero__role { font-size: clamp(1.9rem, 8vw, 2.7rem) !important; }
+  .hero__title .hero__name { font-size: 1.2rem !important; }
+  .hero__title .hero__founder { font-size: 0.84rem !important; }
+  .stat strong,
+  .hero__stats strong { font-size: 1.5rem !important; }
+  .stat strong .stat-plus,
+  .hero__stats strong .stat-plus { font-size: 0.5em !important; }
+  .about__image { height: 300px !important; }
+  .about__experience { width: 100% !important; margin-top: 12px !important; box-shadow: none !important; }
+  .about__image-open { top: 10px !important; left: 10px !important; padding: 5px 9px !important; font-size: 0.66rem !important; }
+  .about__image-dots { bottom: 8px !important; }
+}
+@media (max-width: 380px) {
+  .mobile-menu__nav a { font-size: 0.9rem !important; padding: 6px 0 !important; }
+  .hero__title .hero__role { font-size: 1.75rem !important; }
+  .about__image { height: 260px !important; }
+}

@@ -4,7 +4,10 @@ const NAV = [
   ['About', '#about'], ['Work', '#work'], ['Cloud', '#devops'], ['Live', '#live'],
   ['Services', '#services'], ['Skills', '#skills'], ['Contact', '#contact'],
 ]
-const MOBILE_NAV = [['Home', '#home'], ...NAV]
+const MOBILE_NAV = [
+  ['01', 'Home', '#home'],
+  ...NAV.map(([label, href], i) => [String(i + 2).padStart(2, '0'), label, href]),
+]
 
 export function Preloader() {
   const [done, setDone] = useState(false)
@@ -111,8 +114,8 @@ export function Header({ theme, setTheme, toggle, scrolled }) {
 
       <div className={`mobile-menu${open ? ' is-open' : ''}`} id="mobileMenu" aria-hidden={!open}>
         <nav className="mobile-menu__nav" aria-label="Mobile">
-          {MOBILE_NAV.map(([label, href]) => (
-            <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>
+          {MOBILE_NAV.map(([num, label, href]) => (
+            <a key={href} href={href} onClick={() => setOpen(false)}><span>{num}</span>{label}</a>
           ))}
         </nav>
         <div className="menu-appearance">
